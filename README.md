@@ -1,2 +1,0 @@
-# Among-us-beta-
-Aaaaa
